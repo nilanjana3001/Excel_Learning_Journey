@@ -56,3 +56,7 @@
 * **What I did:** Family festival, so I took a break from practice.
 
 * **Next step:** Practise IF, IFS, AND, OR and SORT, FILTER, TAKE after the hackathon.
+
+### December 2, 2026 — Project Milestone: Student Result Analyzer
+* **What I did:** Built and completed my third Excel project (`projects/student-result-analyzer/`), combining data cleaning (`TRIM`, `PROPER`, `Remove Duplicates`), logical evaluation (`IF` + `AND`, `IFS`, `IF` + `OR`), conditional formatting, summary aggregations (`COUNTIF`, `SUMIF`), and dynamic array lists (`SORT`, `FILTER`, `TAKE`).
+* **What confused me:** Making sure formulas were converted via `Paste Special > Values` before removing duplicates so rows stayed aligned, and getting the column index numbers right inside `SORT` and `TAKE`.

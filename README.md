@@ -30,6 +30,8 @@ I'm a BCA 2nd year student learning Excel, SQL and Power BI to build a career in
 - [Messy Customer List Cleanup] - [Messy Customer List Cleanup](Projects/messy-customer-list-cleanup) :cleaned a messy customer list with PROPER, TRIM and Remove Duplicates
 - [Monthly Expense Tracker](Projects/monthly-expense-tracker): tracked a month of spending with SUMIF, COUNTIF and conditional formatting
 
+- [projects/student-result-analyzer/](./projects/student-result-analyzer/) — Automated student grading, conditional formatting, summary analytics, and dynamic ranking project (`student-result-analyzer.xlsx`) with [screenshot preview](./projects/student-result-analyzer/student-result-analyzer.png).
+
 
 ## Contact
 * LinkedIn: https://www.linkedin.com/in/nilanjana-acharyya-a9b980357
