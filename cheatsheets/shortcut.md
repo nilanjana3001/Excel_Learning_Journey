@@ -49,3 +49,8 @@ It's also a basic concept of EXCEL worksheet.
 
 * **`=AND(cond1, cond2)`** — Returns `TRUE` only if **all** conditions are met.
 * **`=OR(cond1, cond2)`** — Returns `TRUE` if **at least one** condition is met.
+
+## Dynamic Array Functions Reference
+* **`=SORT(array, [sort_index], [sort_order])`** — Sorts a table or range dynamically by a chosen column (`1` for ascending, `-1` for descending).
+* **`=FILTER(array, include, [if_empty])`** — Extracts only the rows that match a specific condition (such as filtering failing marks or a single department).
+* **`=TAKE(array, rows)`** — Pulls a set number of rows from the top or bottom of a range (e.g., `3` for Top 3, `-3` for Bottom 3).

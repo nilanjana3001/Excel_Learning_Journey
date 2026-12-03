@@ -60,3 +60,7 @@
 ### December 2, 2026 — Project Milestone: Student Result Analyzer
 * **What I did:** Built and completed my third Excel project (`projects/student-result-analyzer/`), combining data cleaning (`TRIM`, `PROPER`, `Remove Duplicates`), logical evaluation (`IF` + `AND`, `IFS`, `IF` + `OR`), conditional formatting, summary aggregations (`COUNTIF`, `SUMIF`), and dynamic array lists (`SORT`, `FILTER`, `TAKE`).
 * **What confused me:** Making sure formulas were converted via `Paste Special > Values` before removing duplicates so rows stayed aligned, and getting the column index numbers right inside `SORT` and `TAKE`.
+
+### December 3, 2026
+* **What I did:**  Revision day — documented quick-reference syntax notes for `SORT`, `FILTER`, and `TAKE` in my cheatsheet after completing the Student Result Analyzer project.
+* **Next step:** Start practicing lookup functions (`VLOOKUP` and `XLOOKUP`) in a new `04-lookups` folder.
