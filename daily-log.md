@@ -64,3 +64,7 @@
 ### December 3, 2026
 * **What I did:**  Revision day — documented quick-reference syntax notes for `SORT`, `FILTER`, and `TAKE` in my cheatsheet after completing the Student Result Analyzer project.
 * **Next step:** Start practicing lookup functions (`VLOOKUP` and `XLOOKUP`) in a new `04-lookups` folder.
+
+## Day 8 - 5 Dec 2026
+- Built: Shop Sales & Stock System (VLOOKUP, SUMIF, COUNTIF, IF/AND/RANK)
+- Mistake: clean sheet columns got out of line; fixed by keeping them together
