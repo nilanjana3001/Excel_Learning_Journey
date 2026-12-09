@@ -68,3 +68,12 @@
 ## Day 8 - 5 Dec 2026
 - Built: Shop Sales & Stock System (VLOOKUP, SUMIF, COUNTIF, IF/AND/RANK)
 - Mistake: clean sheet columns got out of line; fixed by keeping them together
+
+### December 9, 2026
+* **What I did:** Completed 13 of 18 practice exams on my Excel course. Today's: 31 Excel Formulas exam (100/100), after finishing exams 7 to 12 on sorting, filtering, data validation, remove duplicates, text to columns, flash fill, paste special and GoTo special.
+
+* **What I learned:** Reviewed the 31 essential Excel formulas, including how `IFERROR` catches formula errors cleanly and returns a custom message instead of `#N/A` or `#VALUE!`.
+
+* **What confused me:** Nothing major today—scored 100/100 on the formulas exam.
+
+* **Next step:** Practise VLOOKUP in my own file, then the last 5 course exams. Semester exams are on until January 30, so I'm keeping daily updates short.
