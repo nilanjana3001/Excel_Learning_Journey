@@ -77,3 +77,10 @@
 * **What confused me:** Nothing major today—scored 100/100 on the formulas exam.
 
 * **Next step:** Practise VLOOKUP in my own file, then the last 5 course exams. Semester exams are on until January 30, so I'm keeping daily updates short.
+* 
+### December 10, 2026
+* **What I did:** Focused on BCA semester exam preparation today; did a quick 2-minute mental review of `VLOOKUP` syntax to keep my daily streak alive.
+
+* **What I learned:** Confirmed the four `VLOOKUP` arguments (`lookup_value`, `table_array`, `col_index_num`, `range_lookup`) before sleeping.
+* **What confused me:** Nothing major today—kept it minimal due to practical and theory exam schedules.
+* **Next step:** Try a quick 5-minute practice drill tomorrow if time permits between exam study blocks.
