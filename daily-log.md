@@ -84,3 +84,12 @@
 * **What I learned:** Confirmed the four `VLOOKUP` arguments (`lookup_value`, `table_array`, `col_index_num`, `range_lookup`) before sleeping.
 * **What confused me:** Nothing major today—kept it minimal due to practical and theory exam schedules.
 * **Next step:** Try a quick 5-minute practice drill tomorrow if time permits between exam study blocks.
+* 
+### December 11, 2026
+* **What I did:** Focused on BCA semester exam prep; did a 2-minute mental review of `IF` and `IFERROR` syntax to protect my daily streak.
+* 
+* **What I learned:** `IFERROR(value, value_if_error)` wraps around any lookup or division formula to replace ugly `#N/A` or `#DIV/0!` errors with clean text or `0`.
+* 
+* **What confused me:** Nothing major today—kept it short to prioritize practical and theory exam revision.
+* 
+* **Next step:** Take Exam 14 of 18 (or run a 5-minute `VLOOKUP` test) tomorrow between study sessions.
