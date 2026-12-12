@@ -93,3 +93,13 @@
 * **What confused me:** Nothing major today—kept it short to prioritize practical and theory exam revision.
 * 
 * **Next step:** Take Exam 14 of 18 (or run a 5-minute `VLOOKUP` test) tomorrow between study sessions.
+
+
+### December 12, 2026
+* **What I did:** Built my first end-to-end Excel dashboard following Chapter 10 of my course: pivot tables, pivot charts and city slicers, laid out on one dashboard sheet.
+
+* **What I learned:** How an Excel project flows from raw data to pivot tables, then pivot charts, then a dashboard,how a slicer filters several pivots at once.
+
+* **What confused me:**  nothing major today
+
+* **Next step:** Add the remaining dashboard features, then push the file with a screenshot and README.
