@@ -103,3 +103,11 @@
 * **What confused me:**  nothing major today
 
 * **Next step:** Add the remaining dashboard features, then push the file with a screenshot and README.
+
+
+### December 14, 2026
+* **What I did:** Completed my first end-to-end Excel Pivot Dashboard practice build by recreating a reference dashboard layout from scratch—building four summary Pivot Tables, custom headers, and three Pivot Charts (bar, pie/donut, and trend line).
+* **What I learned:** Learned how dashboard grid layout, chart consistency, and visual alignment turn raw Pivot Tables into a readable report.
+* **What confused me:** Balancing chart themes and spacing across dark and light styles—will polish the visual styling and upload the `.xlsx` practice file once my laptop is charged.
+* **Next step:** Upload the practice dashboard `.xlsx` file and screenshot into my practice folder, then keep daily updates light for BCA semester exams.
+* 
