@@ -111,3 +111,9 @@
 * **What confused me:** Balancing chart themes and spacing across dark and light styles—will polish the visual styling and upload the `.xlsx` practice file once my laptop is charged.
 * **Next step:** Upload the practice dashboard `.xlsx` file and screenshot into my practice folder, then keep daily updates light for BCA semester exams.
 * 
+### Dec 26, 2026
+- Finalized the `Risk Group` chart on the HR Attrition Dashboard (42.9% attrition for lower-paid overtime vs. 11.8% for everyone else).
+- Completed Stage 1 interview Q&A prep and moved the project toward a standalone repository.
+- Cleaned up accidental repository setup.
+- **Next:** Fix the `Practrice.xlsx` typo, format backend helper sheets (`HR_Summary` decimals and `Employee_Lookup` currency), and draft Stage 2 interview answers.
+- 
