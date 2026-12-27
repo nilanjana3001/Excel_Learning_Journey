@@ -1,0 +1,16 @@
+# Excel Formulas & Debugging Pitfalls (HR Attrition Project)
+
+Quick reference of the core formulas and real errors caught while building the HR Attrition Dashboard on 1,470 employee records.
+
+## Core Formulas Used
+- **Numeric attrition flag (`Left`):** `=IF(C2="Yes",1,0)` — converts text flags into `1`/`0` so a PivotTable **Average** directly calculates the attrition rate percentage.
+- **Combined segment (`Risk Group`):** `=IF(AND(V2="Yes",S2<5000),"Overtime + low pay","Everyone else")` — isolates employees working overtime with monthly income below ₹5,000 (42.9% attrition vs. 11.8% for everyone else).
+- **Dynamic KPI cards:** `=GETPIVOTDATA(...)` linked to raw-count PivotTables (for `1,470` total employees and `237` leavers) rather than `% of Row Total` cells.
+- **Conditional counting & validation:** `COUNT`/`COUNTA`, `COUNTIF`/`COUNTIFS`, `IFS`, and Data Validation lists to keep category entries clean.
+
+## Real Bugs Caught & Fixed
+1. **Single-column sorting risk:** Sorting only a salary column decouples rows and silently corrupts employee records. Always keep an untouched `HR_RAW` tab as a backup.
+2. **Filtered numbers looking "wrong":** Active slicers or internal PivotTable filters (`Row Labels` / `Column Labels`) distort totals. Clear all filters (`Alt + C`) before reading headline KPIs.
+3. **Number format mismatch:** Formatting Average Income as Percentage displays `650293.13%` instead of currency (`₹ 6,502.93`). Check the number format whenever a KPI looks wildly off.
+4. **Object mismatch (Table vs. Chart, Pie vs. Column):** Excel hides the contextual chart `Format` tab if you select a PivotTable instead of a PivotChart, and Pie charts hide side-by-side `Yes` vs. `No` comparisons.
+5. **PivotTable `Sum` vs. `Average`:** On a `1`/`0` helper column like `Left`, switch **Value Field Settings** to **Average** and format as **Percentage** to read attrition rate accurately.
